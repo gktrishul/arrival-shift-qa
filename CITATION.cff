@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the accompanying preprint, When the Questions Change: Separating Shift from Adaptation in Short-Answer Language Models."
+title: "When the Questions Change: aggregate reproduction artifact"
+type: software
+authors:
+  - family-names: Kher
+    given-names: Gaurang
+    affiliation: Atlassian
+abstract: "Offline reconstruction of the preprint's tables and supporting empirical results from recorded aggregate data."
