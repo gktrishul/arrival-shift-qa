@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this artifact, please cite the accompanying preprint, When the Questions Change: Separating Shift from Adaptation in Short-Answer Language Models."
-title: "When the Questions Change: aggregate reproduction artifact"
+message: "If you use this artifact, please cite the accompanying preprint, Shift or Updates? A Frozen Control for Calibration Under Shift in Continually Distilled Language Models."
+title: "Shift or Updates?: aggregate reproduction artifact"
 type: software
 authors:
   - family-names: Kher

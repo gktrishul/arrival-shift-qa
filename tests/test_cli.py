@@ -23,6 +23,11 @@ class CommandTests(unittest.TestCase):
         result=self.run_cli('--evidence'); self.assertEqual(result.returncode,0,result.stderr)
         self.assertIn('SmolLM2-1.7B | unanswerable | 96 | 4 | 60 | 60 | 0 | 32',result.stdout)
         self.assertIn('a10_inloop_int8',result.stdout)
+        self.assertIn('live: 4/240 blanks at cycle 1; 10/1440 over cycles 1-6',result.stdout)
+
+    def test_figure_cli(self):
+        result=self.run_cli('--figure'); self.assertEqual(result.returncode,0,result.stderr)
+        self.assertIn('## Figure 1.',result.stdout); self.assertIn('| 7 | SQuAD 2.0 | 15.0 | 0.0 | 0.294 | 0.694 |',result.stdout)
 
     def test_missing_data_fails_cleanly(self):
         result=self.run_cli('--data-dir',str(ROOT/'tests'),'--table','3')
